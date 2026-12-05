@@ -16,7 +16,7 @@
             //((Crocodile)crocodile).MakeSound();
 
             Dog dog = crocodile as Dog;
-
+            
             if (dog == null) 
             {
                 Console.WriteLine("This is not a dog!");
