@@ -25,9 +25,9 @@ namespace ConsoleApp1
 
         static void Main()
         {
-            employees.Add(new Employee { FullName = "Іваненко І.І.", Position = "Developer", Salary = 2500, Email = "ivanenko@company.com" });
-            employees.Add(new Employee { FullName = "Петренко П.П.", Position = "Manager", Salary = 1800, Email = "petrenko@company.com" });
-            employees.Add(new Employee { FullName = "Сидоренко О.О.", Position = "QA", Salary = 1500, Email = "sydorenko@company.com" });
+            employees.Add(new Employee { FullName = "Іваненко І.І.", Position = "Developer", Salary = 100, Email = "ivanenko@company.com" });
+            employees.Add(new Employee { FullName = "Петренко П.П.", Position = "Manager", Salary = 1500, Email = "petrenko@company.com" });
+            employees.Add(new Employee { FullName = "Сидоренко О.О.", Position = "QA", Salary = 200, Email = "sydorenko@company.com" });
 
             while (true)
             {
